@@ -2,13 +2,19 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://bassatravels.com/</loc>
-    <lastmod>2026-11-12</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://bassatravels.com/viajes-a-indonesia-a-medida.html</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
     <loc>https://bassatravels.com/nosotros.html</loc>
-    <lastmod>2026-11-12</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -56,7 +62,7 @@
   </url>
   <url>
     <loc>https://bassatravels.com/blog/bawah-reserve-anambas-hidroavion-isla-privada.html</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -80,13 +86,13 @@
   </url>
   <url>
     <loc>https://bassatravels.com/blog/luna-de-miel-en-indonesia.html</loc>
-    <lastmod>2026-11-27</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://bassatravels.com/blog/luna-de-miel-en-bali.html</loc>
-    <lastmod>2026-11-27</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -128,7 +134,7 @@
   </url>
   <url>
     <loc>https://bassatravels.com/blog/komodo-yate-privado-dragones-lujo.html</loc>
-    <lastmod>2026-11-25</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -140,13 +146,13 @@
   </url>
   <url>
     <loc>https://bassatravels.com/blog/sumba-lujo-privado-indonesia.html</loc>
-    <lastmod>2026-11-09</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://bassatravels.com/blog/islas-banda-maluku-lujo-phinisi.html</loc>
-    <lastmod>2026-11-09</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -164,13 +170,13 @@
   </url>
   <url>
     <loc>https://bassatravels.com/blog/raja-ampat-lujo-expedicion.html</loc>
-    <lastmod>2026-11-09</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://bassatravels.com/blog/indonesia-mas-alla-de-bali-lujo.html</loc>
-    <lastmod>2026-11-09</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -182,7 +188,7 @@
   </url>
   <url>
     <loc>https://bassatravels.com/blog/mejor-epoca-para-ir-a-bali.html</loc>
-    <lastmod>2026-11-27</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
